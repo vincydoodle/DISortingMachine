@@ -3,7 +3,7 @@
 #include <SparkFun_VL53L5CX_Library.h>
 #include <Wire.h>
 
-// This is my file for teh 2026-2027 Destination Imagination Get Sorted challenge
+// This is my file for the 2026-2027 Destination Imagination Get Sorted challenge
 // This package is meant to be installed onto the board mounted to the scanning ring
 
 struct PololuPacket {
@@ -61,7 +61,6 @@ void setup() {
 }
 
 void loop() {
-
     if (pololuReady == true) {
         pololuReady = false;
         if (pololu.getRangingData(&rawPololuData)) {
